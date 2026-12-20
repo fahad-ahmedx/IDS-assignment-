@@ -1,0 +1,7 @@
+id,attribute,test,statistic,p_value,effect_size,significant at 0.05
+H1,Contract,chi-square | cramers v,952.3080313215634,1.6178507793068554e-207,0.4111310734461616,True
+H2,tenure,mann-whitney u | prob. superiority,1638556.0,1.0685257755521149e-160,0.264804078344421,True
+H3,MonthlyCharges,mann-whitney u | prob. superiority,3860744.0,6.322344915020301e-46,0.6239278710301956,True
+H4,PaymentMethod,chi-square | cramers v,545.2144436184333,7.571918942899567e-118,0.31108226679784695,True
+extra,gender,chi-square | cramers v,0.018367028789542078,0.8921967902255464,0.0018055562879541874,False
+extra,InternetService,chi-square | cramers v,600.8466403853447,3.371396295452316e-131,0.3265678276243502,True

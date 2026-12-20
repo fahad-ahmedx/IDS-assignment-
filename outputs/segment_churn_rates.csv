@@ -1,0 +1,13 @@
+segment,churn rate %,customers
+month-to-month contract,42.71,3875
+one year contract,11.27,1473
+two year contract,2.83,1695
+tenure 12 months or less,47.44,2186
+tenure above 12 months,17.13,4857
+fiber optic internet,41.89,3096
+dsl internet,18.96,2421
+no internet,7.4,1526
+electronic check payment,45.29,2365
+other payment methods,17.06,4678
+no tech support (internet users),41.64,3473
+tech support (internet users),15.17,2044
